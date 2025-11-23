@@ -1,0 +1,19 @@
+{
+  "name": "npm-deep-deps-demo",
+  "version": "1.0.0",
+  "description": "Demonstration of npm packages with deep dependency trees",
+  "private": true,
+  "dependencies": {
+    "webpack": "^5.89.0",
+    "@babel/core": "^7.23.6",
+    "react-scripts": "^5.0.1",
+    "eslint": "^8.56.0",
+    "typescript": "^5.3.3",
+    "next": "^14.0.4"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "@testing-library/react": "^14.1.2"
+  }
+}
+
